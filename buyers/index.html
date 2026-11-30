@@ -1,57 +1,114 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Investor Buyers List | Vicedex Properties</title><meta name="description" content="Join the Vicedex Properties buyers list for off-market assignable contracts in Camden County NJ and Worcester County MA."><link rel="canonical" href="https://vicedex.org/buyers/">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#fbfaf7;--ink:#1d2321;--muted:#5b6560;--brand:#1f5a43;--brand-ink:#fff;--card:#fff;--line:#e3e0d8;--accent:#e9f2ec}
-@media (prefers-color-scheme:dark){:root{--bg:#121614;--ink:#eef2ef;--muted:#a8b3ad;--brand:#5fbf92;--brand-ink:#0d1411;--card:#1a201d;--line:#2b332f;--accent:#1c2a23}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
-.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
-header{border-bottom:1px solid var(--line)}header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
-.logo{font-weight:800;letter-spacing:-.02em;color:var(--ink);text-decoration:none}nav.top a{margin-left:18px;color:var(--muted);text-decoration:none;font-size:14px}nav.top a:hover{color:var(--brand)}@media (max-width:520px){nav.top a{margin-left:10px;font-size:13px}}.phone{color:var(--brand);font-weight:600;text-decoration:none}
-.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;padding:48px 0}
-h1{font-size:clamp(30px,5vw,46px);line-height:1.1;letter-spacing:-.03em;margin:0 0 16px}
-.lede{color:var(--muted);font-size:18px}
-ul.checks{list-style:none;padding:0;margin:20px 0}ul.checks li{padding:6px 0 6px 28px;position:relative}
-ul.checks li:before{content:"✓";position:absolute;left:0;color:var(--brand);font-weight:800}
-form{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
-form h2{margin:0 0 4px;font-size:20px}form p.small{margin:0 0 16px}
-label{display:block;font-weight:600;font-size:14px;margin:12px 0 4px}
-input,select,textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
-.consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--muted);margin-top:14px}.consent input{width:auto;margin-top:4px}
-button{margin-top:18px;width:100%;padding:14px;border:0;border-radius:10px;background:var(--brand);color:var(--brand-ink);font:600 17px Inter,sans-serif;cursor:pointer}
-.small{font-size:13px;color:var(--muted)}
-section.band{padding:48px 0;border-top:1px solid var(--line)}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
-.card b{display:block;font-size:13px;color:var(--brand);margin-bottom:6px}
-.compare{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden}
-.compare th,.compare td{padding:12px;border-bottom:1px solid var(--line);text-align:left;font-size:15px}
-.compare th{background:var(--accent)}
-.disclose{background:var(--accent);border-radius:12px;padding:20px}
-details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:600;cursor:pointer}
-footer{padding:32px 0;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
-.ok{display:none;padding:16px;border-radius:10px;background:var(--accent);margin-top:14px}
-@media (max-width:760px){.hero,.steps{grid-template-columns:1fr}.hero{padding:28px 0}}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+<title>Investor Buyers List | Vicedex Properties</title>
+<meta name="description" content="Join the Vicedex Properties buyers list for off-market assignable contracts in Camden County, NJ and Worcester County, MA, with comps and repair estimates shown.">
+<link rel="canonical" href="https://vicedex.org/buyers/">
+<meta name="theme-color" content="#f4efe6">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vicedex Properties">
+<meta property="og:title" content="Investor Buyers List | Vicedex Properties">
+<meta property="og:description" content="Join the Vicedex Properties buyers list for off-market assignable contracts in Camden County, NJ and Worcester County, MA, with comps and repair estimates shown.">
+<meta property="og:url" content="https://vicedex.org/buyers/">
+<meta property="og:image" content="https://vicedex.org/assets/img/worcester-street.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..600&amp;family=Public+Sans:wght@400..700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="/assets/site.css?v=2">
+<script>document.documentElement.classList.add('js');setTimeout(function(){document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')})},2500)</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="/" aria-label="Vicedex Properties home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="5" fill="#9a3a22"/><path d="M6.5 13.5 16 6l9.5 7.5" fill="none" stroke="#f4efe6" stroke-width="2.2" stroke-linecap="square"/><path d="M10.5 14.5 16 25.5l5.5-11" fill="none" stroke="#f4efe6" stroke-width="2.8" stroke-linejoin="miter"/></svg><span>Vicedex <small>Properties</small></span></a>
+  <nav class="nav" aria-label="Main"><a href="/camden-nj/">Sell in NJ</a><a href="/worcester-ma/">Sell in MA</a><a href="/how-we-buy/">How we buy</a><a href="/buyers/" aria-current=page>Investors</a></nav>
+  <a class="btn brick" href="#start">Join the list</a>
+  <details class="menu"><summary aria-label="Menu"><span></span></summary><nav class="menu-panel" aria-label="Mobile"><a href="/">Home</a><a href="/camden-nj/">Sell in NJ</a><a href="/worcester-ma/">Sell in MA</a><a href="/how-we-buy/">How we buy</a><a href="/buyers/">Investors</a><a href="/privacy/">Privacy & texting</a></nav></details>
+</div></header>
+<main id="main">
+<section class="dark-hero"><div class="wrap lp" style="padding-top:0">
+  <div>
+    <p class="kicker">For investors</p>
+    <h1>Off-market deals, <em>with the numbers shown.</em></h1>
+    <p class="lede">We send a small number of assignable contracts each month in Camden County, NJ and Worcester County, MA. Each one comes with the address, our comps, a repair estimate and one walkthrough time. Tell us your buy box and you'll only hear about deals that fit.</p>
+    <ul class="checks">
+      <li>Contracts with a signed seller disclosure and clean attorney closings</li>
+      <li>As-is pricing with our comps and repair estimate shown</li>
+      <li>Buyers whose buy box matches see each deal first</li>
+    </ul>
+    <p class="small" style="margin-top:22px;color:var(--on-slate-soft)">We market our contract position, not the property. Always do your own due diligence.</p>
+  </div>
+  <form class="form" id="start" data-form="buyer">
+    <div class="label"><span>Free</span><span>Unsubscribe any time</span></div>
+    <h2>Join the buyers list</h2>
+    <p>One email per deal. Nothing else.</p>
+    <div class="field"><label for="b-name">Name or company</label><input id="b-name" name="name" required autocomplete="organization"></div>
+    <div class="field"><label for="b-email">Email</label><input id="b-email" name="email" type="email" required autocomplete="email"></div>
+    <div class="field"><label for="b-mk">Markets</label><select id="b-mk" name="markets"><option>Camden County, NJ</option><option>Worcester County, MA</option><option>Both</option></select></div>
+    <div class="field"><label for="b-towns">Towns you buy in</label><input id="b-towns" name="towns" placeholder="e.g. Camden, Pennsauken"></div>
+    <div class="row2">
+      <div class="field"><label for="b-price">Price range</label><input id="b-price" name="price_range" placeholder="e.g. $60k to $180k"></div>
+      <div class="field"><label for="b-type">Property type</label><select id="b-type" name="types"><option>Single family</option><option>2 to 4 units</option><option>Both</option></select></div>
+    </div>
+    <div class="field"><label for="b-fund">How do you buy?</label><select id="b-fund" name="funding"><option>Cash</option><option>Hard money</option><option>Private money</option></select></div>
+    <button class="btn" type="submit">Join the list <span class="arr">&rarr;</span></button>
+    <p class="after"><a href="/privacy/">Privacy policy</a></p>
+    <div class="ok" role="status" data-mail="Your email app should open with your buy box filled in. Press <b>Send</b> and you're on the list.">Thanks. You're on the list.</div>
+  </form>
+</div></section>
 
-.prose{max-width:720px;padding:40px 0}.prose h1{font-size:clamp(28px,4.5vw,40px)}.prose h2{margin-top:32px}
-.markets{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:28px 0}.markets a.card{text-decoration:none;color:var(--ink);display:block}.markets a.card:hover{border-color:var(--brand)}
-.markets h3{margin:0 0 6px}@media (max-width:760px){.markets{grid-template-columns:1fr}}</style></head><body>
-<header><div class="wrap"><a class="logo" href="/">Vicedex Properties</a><nav class="top"><a href="/">Home</a><a href="/how-we-buy/">How we buy</a><a href="/buyers/">Investors</a></nav></div></header><main class="wrap"><section class="hero"><div>
-<h1>Off-market deals for cash buyers.</h1>
-<p class="lede">We send 1-4 assignable contracts a month in Camden County, NJ and Worcester County, MA: address, numbers, comps and one walkthrough time. Tell us your buy box and you'll only get deals that fit.</p>
-<ul class="checks"><li>Contracts with written seller disclosure and clean attorney closings</li><li>As-is pricing with our comps and repair estimate shown</li><li>Matching buyers see each deal first</li></ul>
-<p class="small">We market our contract position, not the property. Do your own due diligence.</p></div>
-<form id="lead"><h2>Join the buyers list</h2><p class="small">Free. Unsubscribe anytime.</p>
-<label for="n">Name or company</label><input id="n" name="name" required>
-<label for="e">Email</label><input id="e" name="email" type="email" required>
-<label for="m">Markets</label><select id="m" name="markets"><option>Camden County, NJ</option><option>Worcester County, MA</option><option>Both</option></select>
-<label for="t">Towns you buy in</label><input id="t" name="towns" placeholder="e.g. Camden, Pennsauken">
-<label for="p">Price range</label><input id="p" name="price_range" placeholder="e.g. $60k-$180k">
-<label for="ty">Property types</label><select id="ty" name="types"><option>Single family</option><option>2-4 units</option><option>Both</option></select>
-<label for="f">How do you buy?</label><select id="f" name="funding"><option>Cash</option><option>Hard money</option><option>Private money</option></select>
-<button type="submit">Join the list</button><div class="ok" id="ok">Thanks! You're on the list.</div></form></section>
-<script>const FORM_ENDPOINT="";const TO_EMAIL="vicedexinfo@gmail.com";
-document.getElementById('lead').addEventListener('submit',async e=>{e.preventDefault();const d=Object.fromEntries(new FormData(e.target));d.submitted_at=new Date().toISOString();
-if(FORM_ENDPOINT){try{await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...d,form:'buyer'})})}catch(x){}}
-else{location.href='mailto:'+TO_EMAIL+'?subject='+encodeURIComponent('Buyers list: '+d.name)+'&body='+encodeURIComponent(Object.entries(d).map(([k,v])=>k+': '+v).join('\n'))}
-document.getElementById('ok').style.display='block';e.target.querySelector('button').disabled=true;});</script></main><footer><div class="wrap">Vicedex Properties · vicedexinfo@gmail.com · <a href="/privacy/">Privacy &amp; texting policy</a><br>We are real estate investors, not licensed real estate agents or brokers. Nothing on this site is an offer until a written contract is signed.</div></footer></body></html>
+<section class="sec wrap">
+  <div class="sec-head"><div class="num"><b>01</b>What you'll get</div>
+    <div class="body"><h2>Every deal email, <em>the same format.</em></h2>
+    <p>So you can say yes or no in two minutes.</p></div></div>
+  <div class="math">
+    <div class="sheet rv" role="figure" aria-label="Example deal sheet">
+      <div class="top"><span>Deal sheet</span><span>Example format</span></div>
+      <h3>Two-family, Worcester MA</h3>
+      <p class="sub">Format sample. Not a live deal.</p>
+      <div class="stamp">Sample<br>format</div>
+      <table>
+        <tr><td>Contract price</td><td>$___,___</td></tr>
+        <tr><td>Assignment fee</td><td>$__,___</td></tr>
+        <tr><td>Our repair estimate</td><td>$__,___</td></tr>
+        <tr><td>Comps (3, within 0.5 mi, 6 mo)</td><td>attached</td></tr>
+        <tr><td>Occupancy</td><td>stated</td></tr>
+        <tr class="total"><td>Walkthrough</td><td>1 time slot</td></tr>
+      </table>
+      <p class="foot">Earnest money goes to the closing attorney. Close at the seller's attorney or title company.</p>
+    </div>
+    <div>
+      <p class="lede" style="margin-top:0">We buy from sellers who reach out to us, and every seller gets a written disclosure that we may assign. That keeps contracts clean and closings uneventful.</p>
+      <ul class="ticks">
+        <li><span>A.</span>Camden County, NJ and Worcester County, MA</li>
+        <li><span>B.</span>1 to 4 family, mostly older housing stock</li>
+        <li><span>C.</span>Seller has signed our wholesale disclosure</li>
+        <li><span>D.</span>Closings handled by licensed attorneys or title</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <div class="f-grid">
+    <div class="about"><div class="f-brand"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="5" fill="#9a3a22"/><path d="M6.5 13.5 16 6l9.5 7.5" fill="none" stroke="#f4efe6" stroke-width="2.2" stroke-linecap="square"/><path d="M10.5 14.5 16 25.5l5.5-11" fill="none" stroke="#f4efe6" stroke-width="2.8" stroke-linejoin="miter"/></svg>Vicedex Properties</div>
+      <p>A small, local real estate investment company buying 1 to 4 family homes as-is in Camden County, New Jersey and Worcester County, Massachusetts.</p>
+      <p><a href="mailto:vicedexinfo@gmail.com">vicedexinfo@gmail.com</a></p></div>
+    <div><h4>Sellers</h4><ul><li><a href="/camden-nj/">Camden County, NJ</a></li><li><a href="/worcester-ma/">Worcester County, MA</a></li><li><a href="/how-we-buy/">How we buy</a></li></ul></div>
+    <div><h4>Investors</h4><ul><li><a href="/buyers/">Join the buyers list</a></li><li><a href="/how-we-buy/#assignment">Assignment, explained</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="/privacy/">Privacy &amp; texting</a></li><li><a href="/privacy/#credits">Photo credits</a></li><li><a href="mailto:vicedexinfo@gmail.com">Contact</a></li></ul></div>
+  </div>
+  <div class="legal">
+    <p>We are real estate investors, not licensed real estate agents or brokers, and we do not represent buyers or sellers. We may buy a property ourselves or assign our purchase contract to another investor for a fee, which is always disclosed in writing. Nothing on this site is an offer until a written contract is signed.</p>
+    <p>&copy; 2026 Vicedex Properties. We never cold call, robocall or send unsolicited texts.</p>
+  </div>
+  <div class="wordmark" aria-hidden="true">Vicedex<em>.</em></div>
+</div></footer>
+<script src="/assets/site.js?v=2" defer></script>
+</body>
+</html>
