@@ -25,7 +25,7 @@ PHOTOS = {
         place="Three-decker, Worcester MA", author="John Phelan", license="CC BY-SA 3.0",
         lic_url="https://creativecommons.org/licenses/by-sa/3.0/",
         file="https://commons.wikimedia.org/wiki/File:5_Mount_Pleasant_St,_Worcester_MA.jpg"),
-    "nj-hero": dict(src="/assets/img/haddon-heights-station.jpg", w=1600, h=1062,
+    "nj-hero": dict(src="/assets/img/haddon-heights-station.jpg", w=1280, h=844,
         alt="The brick train station and tree-lined business district on Station Avenue, Haddon Heights, New Jersey",
         place="Station Ave, Haddon Heights NJ", author="Jerrye & Roy Klotz, MD", license="CC BY-SA 3.0",
         lic_url="https://creativecommons.org/licenses/by-sa/3.0/",
