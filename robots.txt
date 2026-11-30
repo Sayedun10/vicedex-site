@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vicedex.org/sitemap.xml
